@@ -51,7 +51,7 @@ Projeyi yerel bilgisayarınızda çalıştırmak için terminal üzerinden aşa�
 
 **macOS / Linux Terminal:**
 ```bash
-git clone https://github.com/burakpa/makro-finans-projesi.git
+git clone https://github.com/burakpamukcu/makro-finans-projesi.git
 cd makro-finans-projesi
 python3 -m venv venv
 source venv/bin/activate
@@ -61,7 +61,7 @@ python3 src/makro_analiz_ve_tahmin.py
 
 **Windows PowerShell:**
 ```powershell
-git clone https://github.com/burakpa/makro-finans-projesi.git
+git clone https://github.com/burakpamukcu/makro-finans-projesi.git
 cd makro-finans-projesi
 python -m venv venv
 venv\Scripts\activate
