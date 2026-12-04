@@ -1,4 +1,5 @@
 # Türkiye Ekonomisinde Enflasyon, Döviz Kuru ve Mevduat Faizi Dinamikleri (2016–2026) ve 2027–2028 Senaryo Analizi
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24832689.svg)](https://doi.org/10.5281/zenodo.24832689)
 
 ## Proje Özeti ve İş Sorusu
 Bu çalışma, Türkiye ekonomisinde 2016–2026 dönemindeki **Tüketici Fiyat Endeksi (TÜFE, 2025 = 100,00)**, **nominal USD/TRY döviz kuru** ve **ortalama TL mevduat faiz oranları** arasındaki yapısal ilişkileri incelemektedir.
